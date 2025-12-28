@@ -15,10 +15,6 @@ import { useState } from "react";
 export function NavbarDemo() {
   const navItems = [
     {
-      name: "Home",
-      link: "#",
-    },
-    {
       name: "About",
       link: "#",
     },
