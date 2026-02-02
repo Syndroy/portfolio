@@ -1,13 +1,18 @@
-import Hero from "@/components/Hero";
-import {NavbarDemo} from "@/components/Navbar";
-import { TimelineDemo } from "@/components/Work";
+import Techstack from '@/components/landing/Techstack';
+import Container from '../components/common/Container';
+import Hero from '../components/landing/Hero';
+import About from '../components/landing/About';
+import Projects from '@/components/landing/Projects';
+import PersonalLife from '@/components/landing/PersonalLife';
 
-export default function Home() {
+export default function Page() {
   return (
-    <div className="container max-w-7xl mx-auto">
-      <NavbarDemo/>
-      <Hero/>
-      <TimelineDemo/>
-    </div>
+     <Container className="min-h-screen py-14">
+      <Hero />
+      <About/>
+      <Techstack/>
+      <Projects/>
+      <PersonalLife/>
+    </Container>
   )
 }

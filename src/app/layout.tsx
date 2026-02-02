@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { ThemeProvider } from "@/components/ui/theme-provider"
+import { ViewTransitions } from "next-view-transitions";
+import Navbar from "../components/common/Navbar";
+import { Quote } from "@/components/common/Quote";
 
 export const metadata: Metadata = {
   title: "Portfolio",
@@ -12,9 +16,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
-      <body className="">
+    <html>
+      <body>
+        <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange
+          >
+                  <ViewTransitions>
+        <Navbar/>
         {children}
+        <Quote/>
+        </ViewTransitions>
+        </ThemeProvider>
       </body>
     </html>
   );
