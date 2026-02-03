@@ -103,7 +103,7 @@ export default function Hero() {
       </div>
 
       {/* Text Area */}
-      <div className="flex gap-2 my-3">
+      <div className="flex gap-2 my-3 items-center">
         <div className="bg-muted flex items-center justify-center rounded-md p-2">
           <CodeXmlIcon />
         </div>
@@ -118,7 +118,7 @@ export default function Hero() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {info.map(({ Icon, description }, index) => (
-          <div key={index} className="flex gap-2">
+          <div key={index} className="flex gap-2 items-center">
             <div className="bg-muted flex items-center justify-center rounded-md p-2">
               <Icon aria-hidden />
             </div>

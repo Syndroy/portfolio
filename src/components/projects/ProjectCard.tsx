@@ -81,11 +81,11 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <div className="space-y-4">
           {/* Project Header - Title and Icons */}
           <div className="flex items-center justify-between gap-4">
-            <Link href={project.projectDetailsPageSlug}>
+            {/* <Link href={project.projectDetailsPageSlug}> */}
               <h3 className="group-hover:text-primary text-xl leading-tight font-semibold hover:cursor-pointer">
                 {project.title}
               </h3>
-            </Link>
+            {/* </Link> */}
             <div className="flex items-center gap-2">
               <Tooltip>
                 <TooltipTrigger>

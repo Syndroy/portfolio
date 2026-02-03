@@ -21,7 +21,7 @@ export default function Navbar() {
           <div className="flex items-center justify-center gap-4">
             <Link href="/" className='hover:underline'>Home</Link>
              <Link href="/#work" className='hover:underline'>Work</Link>
-             <Link href="" className='hover:underline'>Blogs</Link>
+             <Link href="/blog" className='hover:underline'>Blogs</Link>
              <Link href="/#projects" className='hover:underline'>Projects</Link>
            
           </div>
