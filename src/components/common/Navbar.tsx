@@ -1,6 +1,7 @@
 
 import Container from './Container';
 import { ModeToggle } from './theme-toggle';
+import Link from 'next/link'
 
 
 export default function Navbar() {
@@ -18,17 +19,17 @@ export default function Navbar() {
             />
           </Link> */}
           <div className="flex items-center justify-center gap-4">
-           
-             <a href="" className='hover:underline'>Work</a>
-             <a href="" className='hover:underline'>Blogs</a>
-             <a href="" className='hover:underline'>Projects</a>
+            <Link href="/" className='hover:underline'>Home</Link>
+             <Link href="/#work" className='hover:underline'>Work</Link>
+             <Link href="" className='hover:underline'>Blogs</Link>
+             <Link href="/#projects" className='hover:underline'>Projects</Link>
            
           </div>
 
         </div>
-        <div className="flex items-center gap-4">
+        {/* <div className="flex items-center gap-4">
           <ModeToggle />
-        </div>
+        </div> */}
       </div>
     </Container>
   );

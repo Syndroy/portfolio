@@ -8,18 +8,18 @@ const setup = [
     name: 'Sports',
     description: 'Sports I enjoy watching and playing to stay fit and have fun.',
     icon: <Volleyball className="size-5" />,
-    href: '#',
+    href: '/sports',
   },
   {
     name: 'Movies',
     description: 'My favourite movies and Webseries.',
     icon: <Clapperboard className="size-5" />,
-    href: '#',
+    href: '/movies',
   },
 ];
 export default function PersonalLife(){
     return(
-       <Container>
+       <Container className="mt-10">
         <h4 className="text-3xl font-semibold">Personal Life</h4>
         <div className="mt-8 flex flex-col gap-4">
        {setup.map((item)=>(

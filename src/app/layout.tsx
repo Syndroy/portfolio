@@ -4,6 +4,7 @@ import { ThemeProvider } from "@/components/ui/theme-provider"
 import { ViewTransitions } from "next-view-transitions";
 import Navbar from "../components/common/Navbar";
 import { Quote } from "@/components/common/Quote";
+import Footer from "@/components/common/Footer";
 
 export const metadata: Metadata = {
   title: "Portfolio",
@@ -28,6 +29,7 @@ export default function RootLayout({
         <Navbar/>
         {children}
         <Quote/>
+        <Footer/>
         </ViewTransitions>
         </ThemeProvider>
       </body>

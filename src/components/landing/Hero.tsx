@@ -3,8 +3,11 @@
 import { LayoutTextFlip } from "@/components/ui/layout-text-flip";
 import { motion } from "motion/react";
 import Image from "next/image";
-import profile from "../../../public/chanhdai-avatar-ghibli.webp";
+import profile from "../../../public/luffy.jpg";
+import { Button } from "@/components/ui/button";
 import Container from "../common/Container";
+import { GitHub } from "../TechStack/github";
+import { LinkedIn } from "../TechStack/linkedin";
 import {
   PhoneIcon,
   CodeXmlIcon,
@@ -15,6 +18,7 @@ import {
   MapPinIcon,
 } from "lucide-react";
 import { useState, useEffect } from "react";
+import { Instagram } from "../TechStack/instagram";
 
 export default function Hero() {
   const [currentTime, setCurrentTime] = useState("");
@@ -37,6 +41,12 @@ export default function Hero() {
     return () => clearInterval(interval);
   }, []);
 
+  const socials = [
+      { name: "GitHub", Icon: GitHub, url: "https://github.com/Syndroy" },
+      { name: "LinkedIn", Icon: LinkedIn, url: "https://www.linkedin.com/in/syndroy-araujo-a0621123b/" },
+      { name: "Instagram", Icon: Instagram, url: "https://www.instagram.com/syndroy_20" },
+    ];
+
   const info = [
     { description: "Goa, India", Icon: MapPinIcon },
     { description: currentTime , Icon: Clock },
@@ -52,9 +62,9 @@ export default function Hero() {
         <Image
           src={profile}
           alt="hero"
-          className="size-40 rounded-full bg-blue-300 dark:bg-yellow-300"
+          className="size-40 rounded-full"
         />
-        <div className="flex flex-col pl-4 w-full justify-end">
+        <div className="flex flex-col pl-4 w-full justify-evenly gap-2">
           <div className="">
           <h1 className="-translate-y-px text-3xl font-semibold">
             Syndroy Araujo
@@ -72,6 +82,23 @@ export default function Hero() {
             </motion.div>
           </div>
         </div>
+        <div className=" flex gap-4">
+          {
+            socials.map(({name, Icon, url}, index)=>(
+                <Button
+                      key={index}
+                      variant="outline"
+                      size="sm"
+                      className="gap-2"
+                    ><a href={url} target="_blank" className="flex gap-2">
+                      <Icon className="w-4 h-4" />
+                      {name}
+                      </a>
+                    </Button>
+                    
+              )
+            )}
+        </div>
         </div>
       </div>
 
@@ -82,7 +109,7 @@ export default function Hero() {
         </div>
         <p className="font-semibold text-lg">
           Full Stack Developer at
-          <a href="" className="hover:underline">
+          <a href="https://endure.tech/" target="_blank"className="hover:underline">
             {" "}
             Endure Technology Solution
           </a>

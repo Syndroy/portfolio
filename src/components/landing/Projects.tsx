@@ -10,7 +10,7 @@ import { Button } from '../ui/button';
 export default function Projects() {
   return (
     <Container className="mt-20">
-      <h4 className="text-3xl font-semibold">Projects</h4>
+      <h4 className="text-3xl font-semibold scroll-my-20" id="projects">Projects</h4>
       <ProjectList className="mt-8" projects={projects.slice(0, 4)} />
       <div className="mt-8 flex justify-center">
         <Button variant="outline">
