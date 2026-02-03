@@ -56,6 +56,7 @@ export const projects: Project[] = [
       { name: 'Next.js', icon: <Nextjs key="nextjs" /> },
       { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
       { name: 'Vercel', icon: <Vercel key="vercel" /> },
+      { name: 'React', icon: <React key="react" /> },
       { name: 'Tailwind CSS', icon: <TailwindCSS key="tailwindcss" /> },
       { name: 'Shadcn UI', icon: <Shadcnui key="shadcnui" /> },
     ],

@@ -48,7 +48,7 @@ export function Experience() {
                     {job.period}
                   </Badge>
                 </div>
-                <ul className="space-y-1.5 text-sm text-muted-foreground">
+                <ul className="space-y-1.5 text-muted-foreground">
                   {job.achievements.map((achievement, i) => (
                     <li key={i} className="flex gap-2">
                       <span className="text-accent mt-0.5">•</span>

@@ -52,7 +52,7 @@ export default function Hero() {
     { description: currentTime , Icon: Clock },
     { description: "+91 7775968113", Icon: PhoneIcon },
     { description: "araujosyndroy@gmail.com", Icon: Mail },
-    { description: "https://syndroyaraujo.com", Icon: Globe },
+    { description: "https://araujosyndroy.in", Icon: Globe },
     { description: "he/him", Icon: Mars },
   ];
 
@@ -64,7 +64,7 @@ export default function Hero() {
           alt="hero"
           className="size-40 rounded-full"
         />
-        <div className="flex flex-col pl-4 w-full justify-evenly gap-2">
+        <div className="flex flex-col w-full justify-evenly gap-2">
           <div className="">
           <h1 className="-translate-y-px text-3xl font-semibold">
             Syndroy Araujo
