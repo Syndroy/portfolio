@@ -62,7 +62,7 @@ export default function Hero() {
         <Image
           src={profile}
           alt="hero"
-          className="size-40 rounded-full"
+          className="h-40 w-40 md:w-50 rounded-full"
         />
         <div className="flex flex-col w-full justify-evenly gap-2">
           <div className="">

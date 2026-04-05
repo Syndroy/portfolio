@@ -5,6 +5,7 @@ import { ViewTransitions } from "next-view-transitions";
 import Navbar from "../components/common/Navbar";
 import { Quote } from "@/components/common/Quote";
 import Footer from "@/components/common/Footer";
+import FloatingChatWidget from "@/components/common/Chatbot";
 
 export const metadata: Metadata = {
   title: "Portfolio",
@@ -28,6 +29,7 @@ export default function RootLayout({
                   <ViewTransitions>
         <Navbar/>
         {children}
+        <FloatingChatWidget/>
         <Quote/>
         <Footer/>
         </ViewTransitions>
