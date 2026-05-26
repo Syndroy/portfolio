@@ -1,8 +1,17 @@
-import React from 'react'
+import Container from '@/components/common/Container'
+import Hero from '@/components/sports/Hero'
+import Achievements from '@/components/sports/Achievements'
+import BestClub from '@/components/sports/BestClub'
+import History from '@/components/sports/History'
 
 const Sports = () => {
   return (
-    <div>Coming soon</div>
+    <Container className="min-h-screen py-14">
+      <Hero/>
+      <Achievements/>
+      <BestClub/>
+      <History/>
+    </Container>
   )
 }
 
