@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ui/theme-provider"
 import { ViewTransitions } from "next-view-transitions";
@@ -20,6 +21,18 @@ export default function RootLayout({
   return (
     <html>
       <body>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-PVP5FDS4L7"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){window.dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-PVP5FDS4L7');
+          `}
+        </Script>
         <ThemeProvider
             attribute="class"
             defaultTheme="system"
