@@ -24,17 +24,17 @@ export default function PersonalLife(){
         <div className="mt-8 flex flex-col gap-4">
        {setup.map((item)=>(
         <Link className="group" href={item.href} key={item.name}>
-        <Card className="flex flex-row justify-between p-2 items-center">
-          <div className="flex flex-row gap-2 items-center">
+        <Card className="flex flex-row justify-between gap-3 p-2 items-center">
+          <div className="flex min-w-0 flex-row gap-2 items-center">
              <div className="bg-muted flex items-center justify-center rounded-md p-2">
                 {item.icon}
               </div>
-            <div>
+            <div className="min-w-0">
             <h3 className="font-semibold text-md">{item.name}</h3>
             <p className="mt-1 text-sm text-muted-foreground">{item.description}</p>
             </div>
           </div>
-          <ArrowRight className="hidden size-4 transition-all duration-300 group-hover:block" />
+          <ArrowRight className="size-4 shrink-0 transition-transform duration-300 group-hover:block md:hidden" />
         </Card>
         </Link>
        ))}

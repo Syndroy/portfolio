@@ -12,13 +12,13 @@ const contactInfo = [
     icon: Mail,
     label: "Email",
     value: "araujosyndroy@gmail.com",
-    href: "mailto:hello@example.com",
+    href: "mailto:araujosyndroy@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
     value: "+91 7775968113",
-    href: "tel:+15551234567",
+    href: "tel:+91 7775968113",
   },
   {
     icon: MapPin,
