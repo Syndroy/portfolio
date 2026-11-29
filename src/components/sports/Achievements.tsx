@@ -25,8 +25,6 @@ const Achievements = () => {
   ];
   return (
     <Container className="mt-10">
-      <div>infintie scroll</div>
-
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {carddata.map((data) => (
           <Card
